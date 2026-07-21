@@ -22,5 +22,75 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+button:not(:disabled),
+[role="button"] {
+  cursor: pointer;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.25;
+  }
+}
+
+/* Stile minimo per l'HTML di descrizione prodotto (proveniente da Shopify) */
+.prose-shop :where(h1, h2, h3, h4) {
+  font-weight: 800;
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+  color: #17150f;
+}
+.prose-shop p {
+  margin-bottom: 0.9em;
+}
+.prose-shop strong,
+.prose-shop b {
+  font-weight: 700;
+  color: #17150f;
+}
+.prose-shop ul,
+.prose-shop ol {
+  margin: 0.75em 0 0.75em 1.25em;
+}
+.prose-shop ul {
+  list-style: disc;
+}
+.prose-shop ol {
+  list-style: decimal;
+}
+.prose-shop li {
+  margin-bottom: 0.35em;
+}
+.prose-shop table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 0.9em;
+}
+.prose-shop th,
+.prose-shop td {
+  border: 1px solid #e5decf;
+  padding: 0.4em 0.6em;
+  text-align: left;
+}
+.prose-shop a {
+  color: #389eff;
+  text-decoration: underline;
 }
